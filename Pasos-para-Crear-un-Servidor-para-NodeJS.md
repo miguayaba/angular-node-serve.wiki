@@ -20,4 +20,5 @@
 17. Escribimos `git clone https://github.com/xxxxxx/xxxxx.git`
 18. Actualizamos las librerias y dependencias `npm update`
 19. Instalamos `npm install pm2 -g` para tener un monitor al servidor
+21. Redireccionamos a nuestro puerto: `iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080`
 20. Iniciamos el servidor con: `pm2 start index.js`
