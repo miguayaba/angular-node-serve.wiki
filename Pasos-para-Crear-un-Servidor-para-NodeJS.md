@@ -19,5 +19,5 @@
 16. Entramos a la carpeta para Clonar el Repositorio
 17. Escribimos `git clone https://github.com/xxxxxx/xxxxx.git`
 18. Actualizamos las librerias y dependencias `npm update`
-19. Instalamos `npm install pm2` para tener un monitor al servidor
+19. Instalamos `npm install pm2 -g` para tener un monitor al servidor
 20. Iniciamos el servidor con: `pm2 start index.js`
