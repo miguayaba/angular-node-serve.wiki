@@ -17,3 +17,5 @@
 14. Entramos al directorio home `cd /home`
 15. Creamos una carpeta para colocar el proyecto `mkdir carpetaproyecto`
 16. Entramos a la carpeta para Clonar el Repositorio
+17. Escribimos `git clone https://github.com/xxxxxx/xxxxx.git`
+18. Actualizamos las librerias y dependencias `npm update`
