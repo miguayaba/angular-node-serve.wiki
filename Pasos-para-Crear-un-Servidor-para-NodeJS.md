@@ -21,6 +21,7 @@
 18. Actualizamos las librerias y dependencias `npm update`
 19. Instalamos `npm install pm2 -g` para tener un monitor al servidor
 21. Redireccionamos a nuestro puerto: `iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 8080`
+
 Si no funciona esa redirección esta otra si me funcionó:
 `iptables -t nat -I PREROUTING --src 0/0 --dst 45.32.196.38 -p tcp --dport 80 -j REDIRECT --to-ports 3800`
 20. Iniciamos el servidor con: `pm2 start index.js`
