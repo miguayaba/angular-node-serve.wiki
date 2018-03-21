@@ -24,4 +24,5 @@
 
 Si no funciona esa redirección esta otra si me funcionó:
 `iptables -t nat -I PREROUTING --src 0/0 --dst 45.32.196.38 -p tcp --dport 80 -j REDIRECT --to-ports 3800`
+
 20. Iniciamos el servidor con: `pm2 start index.js`
