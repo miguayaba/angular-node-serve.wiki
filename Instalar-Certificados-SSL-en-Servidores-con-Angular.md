@@ -36,6 +36,23 @@ app.use(function (req, res, next) {
 })
 
 ````
+Otra alternativa puede ser la siguiente porque a veces la redirección de arriba no funciona y no se porque, pero esta me funcionó:
+
+````
+var httpsServer = https.createServer(credentials, app)
+httpsServer.listen(443)
+
+app.use(function (req, res, next) {
+  if (!req.secure) {
+    var secureUrl = 'https://www.dominio.com' + req.url
+    res.writeHead(301, { 'Location': secureUrl })
+    res.end()
+  }
+  next()
+
+})
+````
+
 3. Editamos el archivo Global.ts de la carpeta services y colocamos:
 ````
 export var GLOBAL = {
